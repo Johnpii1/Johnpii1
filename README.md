@@ -12,11 +12,11 @@
 
 I'm a passionate **Frontend Developer** and **Open Source Contributor** with a growing interest in **Blockchain Development**. I enjoy building responsive web applications, contributing to open-source projects, and exploring innovative technologies across the Web3 ecosystem.
 
-- 🌱 Currently exploring **React, Tailwind CSS, Rust & Stellar**
+- 🌱 Currently learning **React, Tailwind CSS, Rust & Blockchain Development**
 - 💻 Building modern, responsive web applications
 - ⛓️ Exploring Blockchain and Web3 development
 - 🤝 Contributing to open-source projects
-- 🚀 Building projects and collaborating with developers worldwide
+- 🚀 Building innovative projects and collaborating with developers worldwide
 
 ---
 
@@ -39,6 +39,7 @@ I'm a passionate **Frontend Developer** and **Open Source Contributor** with a g
 - 🦀 Rust programming and smart contract development
 - 🌟 Stellar and Soroban blockchain development
 - ⛓️ Exploring Bitcoin Cash and other blockchain ecosystems
+- 🔗 Exploring EVM development and blockchain infrastructure
 
 ---
 
@@ -86,11 +87,32 @@ I'm a passionate **Frontend Developer** and **Open Source Contributor** with a g
 <tr>
 <td width="50%" valign="top">
 
+### 🔮 PredictAM
+
+A creator-driven forecasting ecosystem built on Arc. PredictAM allows creators to publish forecasting questions, enables users to make predictions, and builds reputation through participation and forecasting accuracy.
+
+**Features:**
+- Creator-driven forecasting markets
+- Prediction discovery and exploration
+- User dashboards and portfolios
+- Reputation-focused ecosystem
+- Built on Arc blockchain
+
+<p align="center">
+  <a href="https://github.com/ArcProjectProtocol/PredictAM">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="PredictAM Repository" />
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
 ### 🧩 XOGrid
 
-A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026. XOGrid enables developers to explore and publish smart contract templates while building trust through template verification and registry interactions.
+A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026. XOGrid enables developers to explore and publish smart contract templates while improving trust through template verification and registry interactions.
 
-**Technologies:** React, TypeScript, Tailwind CSS, Lucide React, Bitcoin Cash ecosystem.
+**Technologies:** React, Tailwind CSS, Bitcoin Cash ecosystem.
 
 <p align="center">
   <a href="https://xogrid.vercel.app/">
@@ -102,7 +124,9 @@ A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026.
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 ### 🤖 Pay-Per-Use AI
@@ -112,22 +136,6 @@ An AI-powered platform that provides pay-per-use access to AI tools and services
 <p align="center">
   <a href="https://github.com/WPrasad99/Pay-Per-Use-Ai">
     <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Pay-Per-Use AI Repository" />
-  </a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 Fresh Bounty
-
-An open-source contribution where I fixed issues and improved the codebase.
-
-<p align="center">
-  <a href="https://github.com/Johnpii1/Fresh-Bounty--fork">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Fresh Bounty Repository" />
   </a>
 </p>
 
@@ -156,7 +164,7 @@ A modern certificate creation, management, and verification platform designed to
 
 ### 💰 MiniLend
 
-A decentralized lending platform that allows users to **stake ETH, borrow assets, repay loans, and withdraw funds** through a modern Web3 interface.
+A decentralized lending platform that allows users to stake ETH, borrow assets, repay loans, and withdraw funds through a modern Web3 interface.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Web3-Lending-00D26A?style=for-the-badge" alt="Web3 Lending" />
@@ -174,12 +182,42 @@ A decentralized lending platform that allows users to **stake ETH, borrow assets
 
 <td width="50%" valign="top">
 
+### 🌱 Fresh Bounty
+
+An open-source contribution where I fixed issues, addressed problems, and improved the codebase.
+
+<p align="center">
+  <a href="https://github.com/Johnpii1/Fresh-Bounty--fork">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Fresh Bounty Repository" />
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 ### 🌟 Stellar Projects
 
 Exploring blockchain development and building projects around the Stellar ecosystem, including smart contract development with Soroban.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Stellar-Blockchain-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Blockchain" />
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🚀 More Projects
+
+Building and experimenting with modern frontend, Web3, blockchain, and open-source projects.
+
+<p align="center">
+  <a href="https://github.com/Johnpii1?tab=repositories">
+    <img src="https://img.shields.io/badge/View-All%20Projects-00D26A?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
+  </a>
 </p>
 
 </td>
@@ -190,10 +228,12 @@ Exploring blockchain development and building projects around the Stellar ecosys
 
 ## 🚧 Currently Working On
 
+- 🔮 **PredictAM** — Building a creator-driven forecasting ecosystem on Arc.
+- 🧩 **XOGrid** — Exploring Bitcoin Cash development and smart contract template registries.
 - 🧾 **CertiCraft** — Building a modern certificate creation, management, and verification platform.
 - 💰 **MiniLend** — Exploring decentralized lending and Web3 financial applications.
 - ⚛️ Building modern frontend applications with React and Tailwind CSS.
-- 🦀 Learning Rust and Soroban smart contract development.
+- 🦀 Exploring Rust and Soroban smart contract development.
 - 🌊 Contributing to blockchain open-source projects.
 - 🤝 Collaborating with developers and contributing to open source.
 
