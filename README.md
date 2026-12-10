@@ -1,8 +1,8 @@
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Johnpaul
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Open+Source+Contributor;Blockchain+Enthusiast;Learning+React,+Tailwind+%26+Rust;Welcome+to+my+GitHub" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Open+Source+Contributor;Blockchain+Enthusiast;Building+with+React,+Tailwind+%26+Web3;Welcome+to+my+GitHub" alt="Typing SVG" />
 
 </div>
 
@@ -10,12 +10,13 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Frontend Developer** and **Open Source Contributor** with a growing interest in **Blockchain Development**. I enjoy building responsive web applications, contributing to open-source projects, and continuously learning modern technologies.
+I'm a passionate **Frontend Developer** and **Open Source Contributor** with a growing interest in **Blockchain Development**. I enjoy building responsive web applications, contributing to open-source projects, and exploring innovative technologies across the Web3 ecosystem.
 
-* 🌱 Currently learning **React, Tailwind CSS, Rust & Stellar**
-* 💻 Building modern, responsive web applications
-* 🤝 Contributing to open-source projects
-* 🚀 Expanding my blockchain development skills
+- 🌱 Currently exploring **React, Tailwind CSS, Rust & Stellar**
+- 💻 Building modern, responsive web applications
+- ⛓️ Exploring Blockchain and Web3 development
+- 🤝 Contributing to open-source projects
+- 🚀 Building projects and collaborating with developers worldwide
 
 ---
 
@@ -27,11 +28,17 @@ I'm a passionate **Frontend Developer** and **Open Source Contributor** with a g
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Learning & Exploring
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,tailwind,rust,nodejs,vite&theme=dark" alt="Currently Learning" />
 </p>
+
+- ⚛️ Advanced React development
+- 🎨 Modern UI development with Tailwind CSS
+- 🦀 Rust programming and smart contract development
+- 🌟 Stellar and Soroban blockchain development
+- ⛓️ Exploring Bitcoin Cash and other blockchain ecosystems
 
 ---
 
@@ -43,11 +50,10 @@ I'm a passionate **Frontend Developer** and **Open Source Contributor** with a g
     alt="Johnpaul's GitHub Stats"
   />
 
-<img
- src="https://github-stats-extended.vercel.app/api/top-langs/?username=Johnpii1&layout=compact&theme=tokyonight&hide_border=true"
- alt="Johnpaul's Top Languages"
-/>
-
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Johnpii1&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Johnpaul's Top Languages"
+  />
 </p>
 
 ---
@@ -78,67 +84,74 @@ I'm a passionate **Frontend Developer** and **Open Source Contributor** with a g
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🧩 XOGrid
+
+A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026. XOGrid enables developers to explore and publish smart contract templates while building trust through template verification and registry interactions.
+
+**Technologies:** React, TypeScript, Tailwind CSS, Lucide React, Bitcoin Cash ecosystem.
+
+<p align="center">
+  <a href="https://xogrid.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-Demo-00D26A?style=for-the-badge&logo=vercel&logoColor=white" alt="XOGrid Live Demo" />
+  </a>
+  <a href="https://github.com/XOGrid-Cash/Blaze2026_XOGrid">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="XOGrid Repository" />
+  </a>
+</p>
+
+</td>
 
 <td width="50%" valign="top">
 
 ### 🤖 Pay-Per-Use AI
 
-AI-powered platform that provides pay-per-use access to AI tools and services.
+An AI-powered platform that provides pay-per-use access to AI tools and services.
 
 <p align="center">
-
-<a href="https://github.com/WPrasad99/Pay-Per-Use-Ai">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Pay-Per-Use AI Repository" />
-</a>
-
+  <a href="https://github.com/WPrasad99/Pay-Per-Use-Ai">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Pay-Per-Use AI Repository" />
+  </a>
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 ### 🌱 Fresh Bounty
 
-Open-source contribution where I fixed issues and improved the codebase.
+An open-source contribution where I fixed issues and improved the codebase.
 
 <p align="center">
-
-<a href="https://github.com/Johnpii1/Fresh-Bounty--fork">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Fresh Bounty Repository" />
-</a>
-
+  <a href="https://github.com/Johnpii1/Fresh-Bounty--fork">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Fresh Bounty Repository" />
+  </a>
 </p>
 
 </td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
 ### 🧾 CertiCraft
 
-A modern certificate creation, management, and verification platform.
+A modern certificate creation, management, and verification platform designed to simplify digital certificate management.
 
 <p align="center">
-
-<a href="https://certicraft-frontend.onrender.com/">
-<img src="https://img.shields.io/badge/Live-Demo-00D26A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CertiCraft Live Demo" />
-</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://github.com/Johnpii1">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="CertiCraft GitHub" />
-</a>
-
+  <a href="https://certicraft-frontend.onrender.com/">
+    <img src="https://img.shields.io/badge/Live-Demo-00D26A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CertiCraft Live Demo" />
+  </a>
+  <a href="https://github.com/Johnpii1">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="CertiCraft GitHub" />
+  </a>
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 ### 💰 MiniLend
@@ -146,59 +159,30 @@ A modern certificate creation, management, and verification platform.
 A decentralized lending platform that allows users to **stake ETH, borrow assets, repay loans, and withdraw funds** through a modern Web3 interface.
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Web3-Lending-00D26A?style=for-the-badge" alt="Web3 Lending" />
-
-<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Frontend" />
-
-<img src="https://img.shields.io/badge/Stellar-Soroban-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Soroban" />
-
+  <img src="https://img.shields.io/badge/Web3-Lending-00D26A?style=for-the-badge" alt="Web3 Lending" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Frontend" />
+  <img src="https://img.shields.io/badge/Stellar-Soroban-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Soroban" />
 </p>
 
 <p align="center">
-
-<a href="https://github.com/Johnpii1">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="MiniLend GitHub" />
-</a>
-
+  <a href="https://github.com/Johnpii1">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="MiniLend GitHub" />
+  </a>
 </p>
 
 </td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
 ### 🌟 Stellar Projects
 
-Exploring blockchain development and building projects around the Stellar ecosystem.
+Exploring blockchain development and building projects around the Stellar ecosystem, including smart contract development with Soroban.
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Stellar-Blockchain-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Blockchain" />
-
+  <img src="https://img.shields.io/badge/Stellar-Blockchain-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Blockchain" />
 </p>
 
 </td>
-
-<td width="50%" valign="top">
-
-### 🚀 More Projects
-
-Building and experimenting with modern frontend, Web3, and open-source projects.
-
-<p align="center">
-
-<a href="https://github.com/Johnpii1">
-<img src="https://img.shields.io/badge/View-All%20Projects-00D26A?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-</a>
-
-</p>
-
-</td>
-
 </tr>
 </table>
 
@@ -206,44 +190,24 @@ Building and experimenting with modern frontend, Web3, and open-source projects.
 
 ## 🚧 Currently Working On
 
-* 🧾 **CertiCraft** — Building a modern certificate creation, management, and verification platform
-* 💰 **MiniLend** — Building a decentralized lending platform for Web3 users
-* 🌊 Contributing to blockchain open-source projects
-* ⚛️ Building modern frontend applications with React & Tailwind CSS
-* 🦀 Learning Rust and Soroban smart contract development
-* 🚀 Exploring the Stellar ecosystem
-* 🤝 Contributing to open-source projects and collaborating with developers worldwide
-
-### 🔗 MiniLend
-
-<p align="center">
-
-<a href="https://github.com/Johnpii1">
-<img src="https://img.shields.io/badge/🚀_View_MiniLend-00D26A?style=for-the-badge&logo=github&logoColor=white" alt="View MiniLend" />
-</a>
-
-</p>
-
-### 🔗 CertiCraft
-
-<p align="center">
-
-<a href="https://certicraft-frontend.onrender.com/">
-<img src="https://img.shields.io/badge/🚀_View_CertiCraft_Live-00D26A?style=for-the-badge&logoColor=white" alt="View CertiCraft Live" />
-</a>
-
-</p>
+- 🧾 **CertiCraft** — Building a modern certificate creation, management, and verification platform.
+- 💰 **MiniLend** — Exploring decentralized lending and Web3 financial applications.
+- ⚛️ Building modern frontend applications with React and Tailwind CSS.
+- 🦀 Learning Rust and Soroban smart contract development.
+- 🌊 Contributing to blockchain open-source projects.
+- 🤝 Collaborating with developers and contributing to open source.
 
 ---
 
 ## 🎯 Goals for 2026
 
-* 🚀 Become a Professional Frontend Developer
-* ⚛️ Master React & Tailwind CSS
-* 🦀 Learn Rust for Blockchain Development
-* 🌟 Build Projects on the Stellar Ecosystem
-* 🤝 Contribute Consistently to Open Source
-* 📚 Keep Learning and Building
+- 🚀 Continue growing as a professional Frontend Developer.
+- ⚛️ Improve my React and Tailwind CSS skills.
+- 🦀 Develop my Rust and blockchain development skills.
+- 🌟 Build innovative projects within the Stellar ecosystem.
+- ⛓️ Explore more blockchain ecosystems and technologies.
+- 🤝 Contribute consistently to open-source projects.
+- 📚 Keep learning, building, and collaborating.
 
 ---
 
@@ -260,12 +224,10 @@ Building and experimenting with modern frontend, Web3, and open-source projects.
 ## 👀 Profile Views
 
 <p align="center">
-
-<img
-src="https://komarev.com/ghpvc/?username=Johnpii1&label=Profile%20Views&color=0e75b6&style=for-the-badge"
-alt="Profile Views"
-/>
-
+  <img
+    src="https://komarev.com/ghpvc/?username=Johnpii1&label=Profile%20Views&color=0e75b6&style=for-the-badge"
+    alt="Profile Views"
+  />
 </p>
 
 ---
@@ -275,34 +237,15 @@ alt="Profile Views"
 <p align="left">
 
 <a href="mailto:okolichimaobi08@gmail.com">
-  <img
-    src="https://skillicons.dev/icons?i=gmail"
-    width="48"
-    height="48"
-    alt="Email"
-  />
+  <img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" />
 </a>
-
-  
 
 <a href="https://github.com/Johnpii1">
-  <img
-    src="https://skillicons.dev/icons?i=github"
-    width="48"
-    height="48"
-    alt="GitHub"
-  />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
 </a>
 
-  
-
 <a href="https://t.me/johnpii2" target="_blank">
-  <img
-    src="https://img.icons8.com/color/48/telegram-app--v1.png"
-    width="50"
-    height="50"
-    alt="Telegram"
-  />
+  <img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="50" height="50" alt="Telegram" />
 </a>
 
 </p>
