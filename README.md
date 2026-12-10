@@ -110,7 +110,7 @@ A creator-driven forecasting ecosystem built on Arc. PredictAM allows creators t
 
 ### 🧩 XOGrid
 
-A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026. XOGrid enables developers to explore and publish smart contract templates while improving trust through template verification and registry interactions.
+A Bitcoin Cash (BCH) smart contract template registry platform developed during BCH Blaze 2026. XOGrid helps developers discover, explore, and work with smart contract templates.
 
 **Technologies:** React, Tailwind CSS, Bitcoin Cash ecosystem.
 
@@ -129,6 +129,27 @@ A Bitcoin Cash (BCH) template registry platform developed during BCH Blaze 2026.
 <tr>
 <td width="50%" valign="top">
 
+### ⚡ MandateFlow
+
+A Web3-powered platform developed for the MandateFlow Seoul Hackathon. The platform connects organizations with autonomous agents through a structured workflow for agent registration, hiring requests, work submissions, reviews, and payments.
+
+**Features:**
+- Agent discovery and registration
+- Hiring requests and agent inbox
+- Work submission and review workflows
+- Wallet-based authentication
+- Payment integration
+
+<p align="center">
+  <a href="https://github.com/Johnpii1/mandateflow">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="MandateFlow Repository" />
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
 ### 🤖 Pay-Per-Use AI
 
 An AI-powered platform that provides pay-per-use access to AI tools and services.
@@ -140,7 +161,9 @@ An AI-powered platform that provides pay-per-use access to AI tools and services
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 ### 🧾 CertiCraft
@@ -151,15 +174,13 @@ A modern certificate creation, management, and verification platform designed to
   <a href="https://certicraft-frontend.onrender.com/">
     <img src="https://img.shields.io/badge/Live-Demo-00D26A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CertiCraft Live Demo" />
   </a>
-  <a href="https://github.com/Johnpii1">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="CertiCraft GitHub" />
+  <a href="https://github.com/Johnpii1?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="CertiCraft GitHub" />
   </a>
 </p>
 
 </td>
-</tr>
 
-<tr>
 <td width="50%" valign="top">
 
 ### 💰 MiniLend
@@ -173,13 +194,15 @@ A decentralized lending platform that allows users to stake ETH, borrow assets, 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johnpii1">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="MiniLend GitHub" />
+  <a href="https://github.com/Johnpii1?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="MiniLend GitHub" />
   </a>
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 ### 🌱 Fresh Bounty
@@ -193,9 +216,7 @@ An open-source contribution where I fixed issues, addressed problems, and improv
 </p>
 
 </td>
-</tr>
 
-<tr>
 <td width="50%" valign="top">
 
 ### 🌟 Stellar Projects
@@ -207,20 +228,6 @@ Exploring blockchain development and building projects around the Stellar ecosys
 </p>
 
 </td>
-
-<td width="50%" valign="top">
-
-### 🚀 More Projects
-
-Building and experimenting with modern frontend, Web3, blockchain, and open-source projects.
-
-<p align="center">
-  <a href="https://github.com/Johnpii1?tab=repositories">
-    <img src="https://img.shields.io/badge/View-All%20Projects-00D26A?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-  </a>
-</p>
-
-</td>
 </tr>
 </table>
 
@@ -229,8 +236,9 @@ Building and experimenting with modern frontend, Web3, blockchain, and open-sour
 ## 🚧 Currently Working On
 
 - 🔮 **PredictAM** — Building a creator-driven forecasting ecosystem on Arc.
+- ⚡ **MandateFlow** — Developing a Web3 platform connecting organizations with autonomous agents.
 - 🧩 **XOGrid** — Exploring Bitcoin Cash development and smart contract template registries.
-- 🧾 **CertiCraft** — Building a modern certificate creation, management, and verification platform.
+- 🧾 **CertiCraft** — Building a certificate creation, management, and verification platform.
 - 💰 **MiniLend** — Exploring decentralized lending and Web3 financial applications.
 - ⚛️ Building modern frontend applications with React and Tailwind CSS.
 - 🦀 Exploring Rust and Soroban smart contract development.
